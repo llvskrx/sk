@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shuparna's Website - Home</title>
+</head>
+<body>
+<h1>Welcome to My Personal Website!</h1>
+<p>Hi, I am Shuparna from Manama, Bahrain. <br>
+This website is all about my hobbies and my favorite destination that I would love to visit.</p>
+
+<h1>My Hobbies at a Glance</h1>
+<p>Here are some of the things I enjoy doing in my free time:</p>
+<ul>
+<li>Photography</li>
+<li>Videography and Video Editing</li>
+<li>Doodling</li>
+</ul>
+
+<hr>
+
+<p>To explore more, click the links below:</p>
+<a href="hobbies.html">Learn more about my Hobbies</a><br>
+<a href="destinations.html">See my Favorite Destination</a>
+
+<br><br>
+<img src="https://picsum.photos/id/1015/600/400" alt="Creative Hobby Image" width="500" height="300">
+</body>
+</html>

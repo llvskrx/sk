@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shuparna's Hobbies</title>
+</head>
+<body>
+<h1>My Hobbies</h1>
+<p>I have a few hobbies that keep me creative and happy every day.</p>
+<p>I love Photography because it helps me capture beautiful moments and see the world differently. <br> Videography and Video Editing lets me tell stories through moving images.</p>
+<p>Doodling is my relaxing way to express ideas on paper with simple drawings.</p>
+
+<hr>
+
+<p>Here is an unordered list of why I love my hobbies:</p>
+<ul>
+<li>They help me express my creativity</li>
+<li>I learn new skills with every project</li>
+<li>They bring joy and relaxation to my life</li>
+</ul>
+
+<p>Click below to go back or explore other pages:</p>
+<a href="index.html">Back to Home</a><br>
+<a href="destinations.html">My Favorite Destination</a>
+
+<br><br>
+<img src="https://picsum.photos/id/201/600/400" alt="Photography and Doodling" width="500" height="300">
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shuparna's Favorite Destination</title>
+</head>
+<body>
+<h1>My Favorite Destination - Azerbaijan</h1>
+<p>Right now, Azerbaijan is the place I would love to visit the most.</p>
+<p>It has a perfect mix of modern cities, beautiful nature, and rich history. <br> I dream of walking in Baku, seeing the Flame Towers, and exploring the ancient sites.</p>
+<p>The culture, food, and landscapes there look amazing from the photos and videos I have seen.</p>
+
+<hr>
+
+<p>Here is why I want to visit Azerbaijan:</p>
+<ul>
+<li>Stunning modern architecture in Baku</li>
+<li>Beautiful mountains and nature</li>
+<li>Rich history and unique culture</li>
+</ul>
+
+<p>Links to other pages:</p>
+<a href="index.html">Back to Home</a><br>
+<a href="hobbies.html">My Hobbies</a>
+
+<br><br>
+<img src="https://picsum.photos/id/870/600/400" alt="Azerbaijan Landscape" width="500" height="300">
+</body>
+</html>
